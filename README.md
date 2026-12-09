@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hola, soy Genaro Parra 👋
 
-<!--
-**Genaro-Parra/Genaro-Parra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Full Stack** con foco en **TypeScript**: Angular en el frontend, NestJS en el backend y React Native para mobile.
+También soy **docente de programación** en el CET N°30, donde enseño JavaScript, programación orientada a objetos y estructuras de datos. Explicar código todos los días me obliga a escribirlo claro.
 
-Here are some ideas to get you started:
+📍 Río Negro, Argentina · 💼 Abierto a oportunidades como desarrollador Full Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack
+
+**Frontend:** Angular · React Native (Expo) · TypeScript · JavaScript · HTML · CSS
+**Backend:** NestJS · Node.js · Microservicios · API REST · JWT
+**Bases de datos:** PostgreSQL · MySQL · MongoDB
+**Herramientas:** Git · GitHub · Docker · Postman
+
+---
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**App de Asistencia**](https://github.com/Genaro-Parra/ITS-APP) | App móvil de gestión de asistencia académica, con backend propio | React Native · Expo · NestJS |
+| [**Corpofrut**](https://github.com/GParra-45/NOMBRE-REPO) | Sistema de gestión desarrollado para un caso real | |
+
+
+---
+
+### 📫 Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/genaro-parra-7b11542b0)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:genaro45ezequielparra@gmail.com)
