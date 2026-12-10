@@ -21,12 +21,12 @@ También soy **docente de programación** en el CET N°30, donde enseño JavaScr
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [**App de Asistencia**](https://github.com/Genaro-Parra/ITS-APP) | App móvil de gestión de asistencia académica, con backend propio | React Native · Expo · NestJS |
-| [**Corpofrut**](https://github.com/GParra-45/NOMBRE-REPO) | Sistema de gestión desarrollado para un caso real | React Native . Expo . Angular . Docker |
+| [**Corpofrut**](https://github.com/garciacarrera/project-corpofrut/tree/Testing) | Sistema de gestión desarrollado para un caso real | React Native . Expo . Angular . Docker |
 
 
 ---
 
 ### 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/genaro-parra-7b11542b0/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/genaro-parra-dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](genaro45ezequielparra@gmail.com)
